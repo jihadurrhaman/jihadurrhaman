@@ -1,0 +1,781 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jihadur Rhaman | Cybersecurity Portfolio</title>
+    <meta name="description" content="Official portfolio of Jihadur Rhaman, Computer Science and Technology student at Dhaka Polytechnic Institute and Cybersecurity Learner.">
+    <meta name="keywords" content="Jihadur Rhaman, Cybersecurity, Portfolio, Ethical Hacking, Dhaka Polytechnic Institute">
+    <meta name="author" content="Jihadur Rhaman">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --bg: #030b17;
+            --card: #08182a;
+            --blue: #159cff;
+            --light: #64c5ff;
+            --white: #f1f6ff;
+            --gray: #a8b7cb;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg);
+            color: var(--white);
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* NAVBAR */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(3, 11, 23, 0.95);
+            border-bottom: 1px solid #12395d;
+            backdrop-filter: blur(15px);
+        }
+
+        nav {
+            height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: 800;
+            color: white;
+        }
+
+        .logo span {
+            color: var(--blue);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--blue);
+        }
+
+        .menu-btn {
+            display: none;
+            background: none;
+            color: white;
+            border: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 620px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 45px;
+            padding: 85px 0;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .tag {
+            color: var(--blue);
+            letter-spacing: 4px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            line-height: 1.2;
+            margin: 18px 0;
+        }
+
+        .hero h1 span {
+            color: var(--blue);
+        }
+
+        .hero h3 {
+            font-size: 20px;
+            color: var(--light);
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            color: var(--gray);
+            line-height: 1.9;
+            max-width: 580px;
+            margin-bottom: 28px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            border: 1px solid var(--blue);
+            border-radius: 30px;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .btn.primary {
+            background: var(--blue);
+            color: #001326;
+            font-weight: 600;
+        }
+
+        .btn:hover {
+            background: #0876d5;
+            transform: translateY(-4px);
+        }
+
+        .profile {
+            flex: 0 0 330px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .profile img {
+            width: 290px;
+            height: 290px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid var(--blue);
+            box-shadow: 0 0 30px rgba(21,156,255,0.5);
+        }
+
+        /* GENERAL SECTIONS */
+
+        section {
+            padding: 75px 0;
+            scroll-margin-top: 75px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 45px;
+        }
+
+        .section-title span {
+            color: var(--blue);
+        }
+
+        .about-box {
+            background: var(--card);
+            padding: 35px;
+            border: 1px solid #12395d;
+            border-radius: 18px;
+            line-height: 2;
+            color: var(--gray);
+        }
+
+        .about-box strong {
+            color: var(--light);
+        }
+
+        /* EDUCATION */
+
+        .education-card {
+            background: var(--card);
+            border: 1px solid #12395d;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 750px;
+            margin: auto;
+            transition: 0.3s;
+        }
+
+        .education-card:hover,
+        .skill-card:hover,
+        .project-card:hover {
+            transform: translateY(-7px);
+            border-color: var(--blue);
+            box-shadow: 0 0 20px rgba(21,156,255,0.15);
+        }
+
+        .education-card h3 {
+            color: var(--light);
+            margin-bottom: 10px;
+        }
+
+        .education-card p {
+            color: var(--gray);
+            margin-top: 5px;
+        }
+
+        /* SKILLS */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: var(--card);
+            padding: 28px 15px;
+            text-align: center;
+            border: 1px solid #12395d;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .skill-card .icon {
+            font-size: 35px;
+            color: var(--blue);
+            margin-bottom: 12px;
+        }
+
+        .skill-card h3 {
+            font-size: 16px;
+        }
+
+        /* PROJECTS */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .project-card {
+            background: var(--card);
+            border: 1px solid #12395d;
+            border-radius: 15px;
+            padding: 28px;
+            transition: 0.3s;
+        }
+
+        .project-card .icon {
+            font-size: 35px;
+            color: var(--blue);
+            margin-bottom: 15px;
+        }
+
+        .project-card h3 {
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: var(--gray);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 18px;
+            color: var(--light);
+            font-size: 12px;
+        }
+
+        /* GOAL */
+
+        .goal-box {
+            background: linear-gradient(135deg, #082a4c, #071426);
+            padding: 45px 25px;
+            text-align: center;
+            border-radius: 20px;
+            border: 1px solid #155b91;
+        }
+
+        .goal-box h2 {
+            color: var(--blue);
+            margin-bottom: 15px;
+        }
+
+        .goal-box p {
+            color: var(--gray);
+            line-height: 1.8;
+        }
+
+        /* CONTACT */
+
+        .contact-box {
+            max-width: 650px;
+            margin: auto;
+            background: var(--card);
+            padding: 35px;
+            border: 1px solid #12395d;
+            border-radius: 18px;
+            text-align: center;
+        }
+
+        .contact-box p {
+            color: var(--gray);
+            margin: 15px 0;
+        }
+
+        .contact-box a {
+            color: var(--light);
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #12395d;
+            color: var(--gray);
+            font-size: 13px;
+        }
+
+        /* ANIMATION */
+
+        .glow {
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 5px #159cff;
+            }
+            to {
+                text-shadow: 0 0 22px #159cff;
+            }
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 850px) {
+
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 75px;
+                left: 0;
+                width: 100%;
+                background: #071426;
+                flex-direction: column;
+                padding: 25px;
+                gap: 20px;
+                border-bottom: 1px solid #12395d;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 65px 0;
+            }
+
+            .profile {
+                flex: auto;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+            .hero p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .projects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+
+            .logo {
+                font-size: 18px;
+            }
+
+            .profile img {
+                width: 220px;
+                height: 220px;
+            }
+
+            .hero h3 {
+                font-size: 16px;
+            }
+
+            .section-title {
+                font-size: 27px;
+            }
+
+            .skills-grid,
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-box,
+            .contact-box {
+                padding: 22px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#home" class="logo">
+                    Jihadur <span>Rhaman.</span>
+                </a>
+
+                <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <main>
+    <section class="container hero" id="home">
+
+        <div class="hero-text">
+
+            <div class="tag">WELCOME TO MY PORTFOLIO</div>
+
+            <h1>
+                Hi, I'm <span class="glow">Jihadur Rhaman</span>
+            </h1>
+
+            <h3>Cybersecurity Learner | CST Student</h3>
+
+            <p>
+                I am a student of Dhaka Polytechnic Institute,
+                Department of Computer Science and Technology.
+                I am passionate about technology, networking,
+                Linux and Cybersecurity. My dream is to become
+                a professional Cybersecurity Specialist.
+            </p>
+
+            <div class="buttons">
+                <a href="#about" class="btn primary">Explore More →</a>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+
+        </div>
+
+        <div class="profile">
+            <!-- নিজের ছবি assets/profile.jpg নামে রাখবে -->
+            <img src="pic/Profile.png.png"
+                 alt="Jihadur Rhaman profile photo"
+                 onerror="this.style.display='none'">
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about">
+        <div class="container">
+
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <div class="about-box">
+
+                <p>
+                    Hello! My name is <strong>Jihadur Rhaman</strong>.
+                    I am from Bangladesh. I am currently studying
+                    Computer Science and Technology at
+                    <strong>Dhaka Polytechnic Institute</strong>.
+                </p>
+
+                <p>
+                    I am learning Cybersecurity and exploring
+                    different areas of information technology.
+                    I enjoy learning new things and improving
+                    my technical skills every day.
+                </p>
+
+                <p>
+                    My main interests are Linux, Networking,
+                    Web Security and Ethical Hacking.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section id="education">
+        <div class="container">
+
+            <h2 class="section-title">My <span>Education</span></h2>
+
+            <div class="education-card">
+
+                <h3>Dhaka Polytechnic Institute</h3>
+
+                <p><strong>Department:</strong> Computer Science and Technology</p>
+
+                <p><strong>Program:</strong> Diploma in Engineering</p>
+
+                <p><strong>Country:</strong> Bangladesh</p>
+
+                <p><strong>Field:</strong> Computer Science & Technology</p>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+        <div class="container">
+
+            <h2 class="section-title">My <span>Skills</span></h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="icon">🐧</div>
+                    <h3>Linux Basics</h3>
+                </div>
+
+                <div class="skill-card">
+                    <div class="icon">🌐</div>
+                    <h3>Networking Basics</h3>
+                </div>
+
+                <div class="skill-card">
+                    <div class="icon">🐍</div>
+                    <h3>Python Basics</h3>
+                </div>
+
+                <div class="skill-card">
+                    <div class="icon">☕</div>
+                    <h3>Java Basics</h3>
+                </div>
+
+                <div class="skill-card">
+                    <div class="icon">💻</div>
+                    <h3>HTML</h3>
+                </div>
+
+                <div class="skill-card">
+                    <div class="icon">🎨</div>
+                    <h3>CSS</h3>
+                </div>
+
+                <div class="skill-card">
+                    <div class="icon">🔐</div>
+                    <h3>Cybersecurity Learning</h3>
+                </div>
+
+                <div class="skill-card">
+                    <div class="icon">⚡</div>
+                    <h3>Kali Linux Basics</h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+        <div class="container">
+
+            <h2 class="section-title">My <span>Projects</span></h2>
+
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="icon">🌐</div>
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        My personal portfolio website built
+                        using HTML, CSS and JavaScript.
+                    </p>
+                    <span class="status">Personal Project</span>
+                </div>
+
+                <div class="project-card">
+                    <div class="icon">🐧</div>
+                    <h3>Linux Practice</h3>
+                    <p>
+                        Practicing Linux commands and learning
+                        basic system administration.
+                    </p>
+                    <span class="status">Learning Project</span>
+                </div>
+
+                <div class="project-card">
+                    <div class="icon">🔒</div>
+                    <h3>Cybersecurity Lab</h3>
+                    <p>
+                        Learning networking and security testing
+                        in a safe practice environment.
+                    </p>
+                    <span class="status">Learning Project</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CAREER GOAL -->
+
+    <section>
+        <div class="container">
+
+            <div class="goal-box">
+
+                <h2>My Career Goal 🚀</h2>
+
+                <p>
+                    My dream is to become a professional
+                    Cybersecurity Specialist. I want to develop
+                    my skills in Web Application Security,
+                    Ethical Hacking and Penetration Testing
+                    and help make the digital world safer.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+        <div class="container">
+
+            <h2 class="section-title">Contact <span>Me</span></h2>
+
+            <div class="contact-box">
+
+                <h3>Let's Connect!</h3>
+
+                <p>
+                    I am always interested in learning,
+                    connecting and sharing knowledge
+                    about technology and cybersecurity.
+                </p>
+
+                <!-- নিজের ইমেইল এখানে বসাবে -->
+                <p>Email:
+                    <a href="mailto:bmjihadmia@gmail.com">
+                        bmjihadmia@gmail.com
+                    </a>
+                </p>
+
+                <!-- নিজের GitHub link বসাবে -->
+                <p>GitHub:
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                        Visit My GitHub
+                    </a>
+                </p>
+
+                <!-- নিজের LinkedIn link বসাবে -->
+                <p>Facebook:
+                    <a href="https://www.facebook.com/jihadur.rahman.3304" target="_blank" rel="noopener noreferrer">
+                        Visit My LinkedIn
+                    </a>
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>
+            © <span id="year"></span> Jihadur Rhaman.
+            All Rights Reserved.
+        </p>
+        <p>Designed with ❤️ by Jihadur Rhaman</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const menuBtn = document.getElementById("menuBtn");
+        const navLinks = document.getElementById("navLinks");
+
+        menuBtn.addEventListener("click", function() {
+            navLinks.classList.toggle("active");
+        });
+
+        document.querySelectorAll(".nav-links a").forEach(link => {
+            link.addEventListener("click", function() {
+                navLinks.classList.remove("active");
+            });
+        });
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+    </script>
+
+</body>
+</html>
